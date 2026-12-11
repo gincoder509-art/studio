@@ -60,7 +60,7 @@ export default function ServicesPage({ params: { locale } }: { params: { locale:
   const t = useTranslations('ServicesPage');
   const tNav = useTranslations('Navigation');
   const categories = ['web', 'automation', 'dev', 'other'];
-  const whatsappNumber = '50933377934';
+  const whatsappNumber = '50944539500';
 
   const breadcrumbs = generateBreadcrumbs([
     { name: tNav('home'), item: `${siteConfig.url}/${locale}` },

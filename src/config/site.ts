@@ -10,7 +10,7 @@ export const siteConfig = {
   email: "gincoder-ms@outlook.fr",
   socials: {
     facebook: "https://www.facebook.com/share/1AgEHU17B3/",
-    whatsapp: "https://wa.me/50933377934",
+    whatsapp: "https://wa.me/50944539500",
     instagram: "https://www.instagram.com/gincoderms",
   },
   keywords: [

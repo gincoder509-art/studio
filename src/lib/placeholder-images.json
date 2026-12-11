@@ -3,55 +3,55 @@
     {
       "id": "restaurant",
       "description": "A modern and elegant website for a gourmet restaurant, featuring menus, reservations, and a gallery.",
-      "imageUrl": "https://ecf-worspace.github.io/vitrines/thumbs/restaurant.jpg",
+      "imageUrl": "/projects/restaurant.jpg",
       "imageHint": "restaurant food"
     },
     {
       "id": "boutique",
       "description": "A chic online storefront for a fashion boutique, highlighting the latest collections and brand story.",
-      "imageUrl": "https://ecf-worspace.github.io/vitrines/thumbs/boutique.jpg",
+      "imageUrl": "/projects/boutique.jpg",
       "imageHint": "clothing store"
     },
     {
       "id": "barber",
       "description": "A stylish and user-friendly website for a modern barbershop, with service lists and appointment booking.",
-      "imageUrl": "https://ecf-worspace.github.io/vitrines/thumbs/barber.jpg",
+      "imageUrl": "/projects/barber.jpg",
       "imageHint": "barber shop"
     },
     {
       "id": "clinique",
       "description": "A professional and trustworthy website for a medical clinic, providing information on services and staff.",
-      "imageUrl": "https://ecf-worspace.github.io/vitrines/thumbs/clinique.jpg",
+      "imageUrl": "/projects/clinique.jpg",
       "imageHint": "medical clinic"
     },
     {
       "id": "ecole",
       "description": "An informative site for an educational establishment, detailing courses, and registration information.",
-      "imageUrl": "https://ecf-worspace.github.io/vitrines/thumbs/ecole.jpg",
+      "imageUrl": "/projects/ecole.jpg",
       "imageHint": "school classroom"
     },
     {
       "id": "formation",
       "description": "A platform for online courses, offering a seamless learning experience for students.",
-      "imageUrl": "https://ecf-worspace.github.io/vitrines/thumbs/formation.jpg",
+      "imageUrl": "/projects/formation.jpg",
       "imageHint": "online course"
     },
     {
       "id": "eglise",
       "description": "A welcoming website for a church, sharing event schedules, sermons, and community news.",
-      "imageUrl": "https://ecf-worspace.github.io/vitrines/thumbs/eglise.jpg",
+      "imageUrl": "/projects/eglise.jpg",
       "imageHint": "church interior"
     },
     {
       "id": "onglerie",
       "description": "An elegant website for a nail salon, showcasing services, a portfolio of nail art, and booking options.",
-      "imageUrl": "https://ecf-worspace.github.io/vitrines/thumbs/onglerie.jpg",
+      "imageUrl": "/projects/onglerie.jpg",
       "imageHint": "nail salon"
     },
     {
       "id": "particulier",
       "description": "A showcase site for a professional offering various trades like plumbing, electricity, and more.",
-      "imageUrl": "https://ecf-worspace.github.io/vitrines/thumbs/particulier.jpg",
+      "imageUrl": "/projects/particulier.jpg",
       "imageHint": "professional tools"
     },
     {

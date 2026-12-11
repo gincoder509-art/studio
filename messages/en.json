@@ -171,9 +171,9 @@
           "code": "HTG",
           "symbol": "HTG",
           "prices": [
-            "5 000",
-            "15 000",
-            "35 000"
+            "18 000",
+            "32 000",
+            "55 000"
           ],
           "suffix": [
             "",
@@ -185,9 +185,9 @@
           "code": "USD",
           "symbol": "$",
           "prices": [
-            "600",
-            "1 200",
-            "2 500"
+            "700",
+            "1 400",
+            "2 800"
           ],
           "suffix": [
             "",
@@ -199,9 +199,9 @@
           "code": "EUR",
           "symbol": "€",
           "prices": [
-            "550",
-            "1 100",
-            "2 300"
+            "650",
+            "1 300",
+            "2 600"
           ],
           "suffix": [
             "",
@@ -278,19 +278,19 @@
           "simple-showcase": {
             "title": "Showcase Website",
             "description": "An elegant, professional site to present your business. Perfect for making a quick and effective impact.",
-            "price": "5 000 - 15 000 HTG",
+            "price": "18 000 - 32 000 HTG",
             "whatsappMessage": "Hello! I am interested in the 'Showcase Website' service and would like to get more information."
           },
           "whatsapp-qr": {
             "title": "WhatsApp QR Page",
             "description": "A simple page accessible via QR code, to instantly redirect your customers to a WhatsApp chat.",
-            "price": "3 000 - 5 000 HTG",
+            "price": "8 000 - 12 000 HTG",
             "whatsappMessage": "Hello! I am interested in the 'WhatsApp QR Page' service and would like to get more information."
           },
           "advanced-landing": {
             "title": "Advanced Landing Page",
             "description": "A powerful single-page site designed to attract new customers and grow your business.",
-            "price": "15 000 - 30 000 HTG",
+            "price": "32 000 - 55 000 HTG",
             "whatsappMessage": "Hello! I am interested in the 'Advanced Landing Page' service and would like to get more information."
           }
         }
@@ -301,19 +301,19 @@
           "telegram-bot": {
             "title": "Telegram Group Assistant",
             "description": "An intelligent assistant for your Telegram group that automatically answers questions and shares information.",
-            "price": "20 000 - 40 000 HTG",
+            "price": "40 000 - 70 000 HTG",
             "whatsappMessage": "Hello! I am interested in the 'Telegram Group Assistant' service and would like to get more information."
           },
           "python-script": {
             "title": "Task Automation Script",
             "description": "A custom tool to handle your repetitive digital tasks, saving you time and effort every day.",
-            "price": "15 000 - 30 000 HTG",
+            "price": "30 000 - 55 000 HTG",
             "whatsappMessage": "Hello! I am interested in the 'Task Automation' service and would like to get more information."
           },
           "whatsapp-autoresponder": {
             "title": "WhatsApp AI Responder",
             "description": "Ensure instant communication with an intelligent auto-responder that handles messages for you 24/7.",
-            "price": "25 000 - 45 000 HTG",
+            "price": "45 000 - 80 000 HTG",
             "whatsappMessage": "Hello! I am interested in the 'WhatsApp Auto-Responder' service and would like to get more information."
           }
         }
@@ -324,19 +324,19 @@
           "php-script": {
             "title": "Small Custom Feature",
             "description": "Add a special feature to your website, like a contact form or a custom calculator.",
-            "price": "10 000 - 25 000 HTG",
+            "price": "20 000 - 45 000 HTG",
             "whatsappMessage": "Hello! I am interested in the 'Small Custom Feature' service and would like to get more information."
           },
           "discord-bot": {
             "title": "Community Bot (Discord)",
             "description": "Liven up your community with a custom bot for games, moderation, and fun interactive features.",
-            "price": "20 000 - 40 000 HTG",
+            "price": "40 000 - 70 000 HTG",
             "whatsappMessage": "Hello! I am interested in the 'Community Bot (Discord)' service and would like to get more information."
           },
           "dynamic-app": {
             "title": "Custom Web App",
             "description": "A complete, tailor-made web application with user accounts, data storage, and interactive tools.",
-            "price": "40 000 - 80 000 HTG",
+            "price": "70 000 - 140 000 HTG",
             "whatsappMessage": "Hello! I am interested in the 'Custom Web App' service and would like to get more information."
           }
         }
@@ -347,37 +347,37 @@
           "pro-flyer": {
             "title": "Pro Flyer / Visual",
             "description": "Eye-catching designs for your marketing campaigns, events, or social media communications.",
-            "price": "2 500 - 6 000 HTG",
+            "price": "5 000 - 12 000 HTG",
             "whatsappMessage": "Hello! I am interested in the 'Pro Flyer / Visual' service and would like to get more information."
           },
           "simple-logo": {
             "title": "Simple Logo",
             "description": "Create a strong visual identity with a memorable and clean logo that perfectly represents your brand.",
-            "price": "8 000 - 20 000 HTG",
+            "price": "15 000 - 35 000 HTG",
             "whatsappMessage": "Hello! I am interested in the 'Simple Logo' service and would like to get more information."
           },
           "social-banner": {
             "title": "Social Media Banner",
             "description": "Banners optimized for Facebook, Twitter, etc., to ensure a consistent and professional brand image.",
-            "price": "4 000 - 8 000 HTG",
+            "price": "8 000 - 15 000 HTG",
             "whatsappMessage": "Hello! I am interested in the 'Social Media Banner' service and would like to get more information."
           },
           "tech-consultation": {
             "title": "Digital Strategy Advice",
             "description": "Get clear advice on the best digital tools for your project and a roadmap for success.",
-            "price": "10 000 - 25 000 HTG",
+            "price": "20 000 - 45 000 HTG",
             "whatsappMessage": "Hello! I am interested in the 'Digital Strategy Advice' service and would like to get more information."
           },
           "security-audit": {
             "title": "Site / Security Check-up",
             "description": "Identify and fix security weak points on your website to protect your data and your users' data.",
-            "price": "10 000 - 25 000 HTG",
+            "price": "20 000 - 45 000 HTG",
             "whatsappMessage": "Hello! I am interested in the 'Site / Security Check-up' service and would like to get more information."
           },
           "express-training": {
             "title": "Quick-start Training",
             "description": "A short training session to help you master a specific digital tool for your business needs.",
-            "price": "6 000 - 15 000 HTG",
+            "price": "12 000 - 30 000 HTG",
             "whatsappMessage": "Hello! I am interested in the 'Quick-start Training' service and would like to get more information."
           }
         }

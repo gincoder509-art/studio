@@ -3,61 +3,61 @@
     {
       "id": "restaurant",
       "description": "A modern and elegant website for a gourmet restaurant, featuring menus, reservations, and a gallery.",
-      "imageUrl": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxyZXN0YXVyYW50JTIwZm9vZHxlbnwwfHx8fDE3NjkxNDg1MzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://ecf-worspace.github.io/vitrines/thumbs/restaurant.jpg",
       "imageHint": "restaurant food"
     },
     {
       "id": "boutique",
       "description": "A chic online storefront for a fashion boutique, highlighting the latest collections and brand story.",
-      "imageUrl": "https://images.unsplash.com/photo-1521335629791-ce4aec67dd15?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjbG90aGluZyUyMHN0b3JlfGVufDB8fHx8MTc2OTA5NTIzMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://ecf-worspace.github.io/vitrines/thumbs/boutique.jpg",
       "imageHint": "clothing store"
     },
     {
       "id": "barber",
       "description": "A stylish and user-friendly website for a modern barbershop, with service lists and appointment booking.",
-      "imageUrl": "https://images.unsplash.com/photo-1605497788044-5a32c7078486?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiYXJiZXIlMjBzaG9wfGVufDB8fHx8MTc2OTIwMjU4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://ecf-worspace.github.io/vitrines/thumbs/barber.jpg",
       "imageHint": "barber shop"
     },
     {
       "id": "clinique",
       "description": "A professional and trustworthy website for a medical clinic, providing information on services and staff.",
-      "imageUrl": "https://images.unsplash.com/photo-1758691461973-553db5285280?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxM3x8Q2xpbmljJTIwbWVkaWNhbCUyMGltYWdlfGVufDB8fHx8MTc2OTIwNDI1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://ecf-worspace.github.io/vitrines/thumbs/clinique.jpg",
       "imageHint": "medical clinic"
     },
     {
       "id": "ecole",
       "description": "An informative site for an educational establishment, detailing courses, and registration information.",
-      "imageUrl": "https://images.unsplash.com/photo-1509062522246-3755977927d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzY2hvb2wlMjBjbGFzc3Jvb218ZW58MHx8fHwxNzY5MjAyNTg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://ecf-worspace.github.io/vitrines/thumbs/ecole.jpg",
       "imageHint": "school classroom"
     },
     {
       "id": "formation",
       "description": "A platform for online courses, offering a seamless learning experience for students.",
-      "imageUrl": "https://images.unsplash.com/photo-1588702547919-26089e690ecc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxvbmxpbmUlMjBjb3Vyc2V8ZW58MHx8fHwxNzY5MTk3MzEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://ecf-worspace.github.io/vitrines/thumbs/formation.jpg",
       "imageHint": "online course"
     },
     {
       "id": "eglise",
       "description": "A welcoming website for a church, sharing event schedules, sermons, and community news.",
-      "imageUrl": "https://images.unsplash.com/photo-1551634979-443bd43773cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaHVyY2glMjBpbnRlcmlvcnxlbnwwfHx8fDE3NjkyMDI1ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://ecf-worspace.github.io/vitrines/thumbs/eglise.jpg",
       "imageHint": "church interior"
     },
     {
       "id": "onglerie",
       "description": "An elegant website for a nail salon, showcasing services, a portfolio of nail art, and booking options.",
-      "imageUrl": "https://images.unsplash.com/photo-1632345031435-8727f6897d53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuYWlsJTIwc2Fsb258ZW58MHx8fHwxNzY5MjAyNTg3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://ecf-worspace.github.io/vitrines/thumbs/onglerie.jpg",
       "imageHint": "nail salon"
     },
     {
       "id": "particulier",
       "description": "A showcase site for a professional offering various trades like plumbing, electricity, and more.",
-      "imageUrl": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0b29sc3xlbnwwfHx8fDE3NjkzODU3NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://ecf-worspace.github.io/vitrines/thumbs/particulier.jpg",
       "imageHint": "professional tools"
     },
     {
       "id": "developer",
-      "description": "A developer's workspace with code on a screen.",
-      "imageUrl": "https://images.unsplash.com/flagged/photo-1567514650496-be446ae38bdb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkZXZlbG9wZXIlMjB3b3Jrc3BhY2V8ZW58MHx8fHwxNzY5MTc4MjAxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Logo Gincoder Multi-Service",
+      "imageUrl": "/logo.png",
       "imageHint": "developer workspace"
     },
     {

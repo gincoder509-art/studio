@@ -27,13 +27,13 @@ export const projectIds = [
 ];
 
 export const projectLinks: Record<string, string> = {
-  restaurant: 'https://gincoder509-art.github.io/restaurant-vitrine/',
-  boutique: 'https://gincoder509-art.github.io/boutique-vitrine/',
-  barber: 'https://gincoder509-art.github.io/barber-vitrine/',
-  clinique: 'https://gincoder509-art.github.io/clinique-vitrine/',
-  ecole: 'https://gincoder509-art.github.io/ecole-vitrine/',
-  formation: 'https://gincoder509-art.github.io/formation-vitrine/',
-  eglise: 'https://gincoder509-art.github.io/eglise-vitrine/',
-  onglerie: 'https://gincoder509-art.github.io/onglerie-vitrine/',
-  particulier: 'https://gincoder509-art.github.io/particulier-vitrine/',
+  restaurant: 'https://ecf-worspace.github.io/vitrines/restaurant/',
+  boutique: 'https://ecf-worspace.github.io/vitrines/boutique/',
+  barber: 'https://ecf-worspace.github.io/vitrines/barber/',
+  clinique: 'https://ecf-worspace.github.io/vitrines/clinique/',
+  ecole: 'https://ecf-worspace.github.io/vitrines/ecole/',
+  formation: 'https://ecf-worspace.github.io/vitrines/formation/',
+  eglise: 'https://ecf-worspace.github.io/vitrines/eglise/',
+  onglerie: 'https://ecf-worspace.github.io/vitrines/onglerie/',
+  particulier: 'https://ecf-worspace.github.io/vitrines/particulier/',
 };

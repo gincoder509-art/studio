@@ -159,7 +159,7 @@ export default function Home({params: {locale}}: {params: {locale: string}}) {
                       width={600}
                       height={400}
                       priority
-                      className="mx-auto aspect-video overflow-hidden rounded-xl object-cover transition-all duration-300 group-hover:scale-105"
+                      className="mx-auto aspect-video w-full max-w-[420px] rounded-xl object-contain p-6 transition-all duration-300 group-hover:scale-105"
                       data-ai-hint={heroImage.imageHint}
                     />
                 </div>

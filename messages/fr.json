@@ -31,15 +31,15 @@
     "rightsReserved": ". © {currentYear} Tous droits réservés."
   },
   "HomePage": {
-    "heroBadge": "Développeur Web & IA Freelance",
-    "heroTitle": "Vous avez une vision. J'ai le code pour la concrétiser.",
-    "heroSubtitle": "Salut, c'est Gincoder. Développeur web freelance basé en Haïti, je conçois des sites web sublimes, ultra-performants et des solutions IA qui séduisent et convertissent. Prêt à laisser votre empreinte ?",
+    "heroBadge": "Sites web · Haïti",
+    "heroTitle": "Votre commerce en ligne, en une semaine.",
+    "heroSubtitle": "Salut, c'est Gincoder. Je fais des sites pour les commerces et les institutions en Haïti. Vous choisissez un modèle, je mets vos photos et votre nom, et votre site est en ligne.",
     "typewriter": {
-      "static": "J’AIDE LES ENTREPRISES À",
+      "static": "JE FAIS DES SITES POUR",
       "words": [
-        "BÂTIR DES SITES HAUTE PERFORMANCE.",
-        "TRANSFORMER LEUR VISION EN RÉALITÉ.",
-        "DÉVELOPPER DES SOLUTIONS IA SUR MESURE."
+        "LES RESTAURANTS ET LES BOUTIQUES.",
+        "LES ÉCOLES ET LES CLINIQUES.",
+        "LES SALONS ET LES ÉGLISES."
       ]
     },
     "contactMethods": {
@@ -50,10 +50,10 @@
     },
     "about": {
       "badge": "Qui suis-je",
-      "title": "Du Code à la Création : Mon Parcours de Développeur",
-      "p1": "Je suis un développeur passionné et orienté résultats, doué pour transformer des problèmes complexes en expériences numériques élégantes et conviviales. Mon parcours dans la technologie a commencé par une profonde curiosité pour le fonctionnement des choses, qui s'est transformée en une véritable passion pour la création de sites web robustes et d'applications intelligentes.",
-      "p2": "Basé en Haïti, j'apporte une perspective unique et une volonté implacable de fournir des produits numériques de classe mondiale. Mon expertise réside dans la stack web moderne, en particulier Next.js et React pour créer des frontends ultra-rapides, et Genkit pour intégrer de puissantes capacités d'IA. Je n'écris pas seulement du code ; je construis des solutions qui stimulent la croissance et résolvent les problèmes concrets de mes clients.",
-      "cta": "Découvrez Mes Services"
+      "title": "Qui je suis",
+      "p1": "Je m'appelle Gincoder. Je fais des sites web pour les commerces et les institutions en Haïti. J'habite à Limonade, dans le Nord.",
+      "p2": "Je travaille avec Next.js et React, et j'utilise l'IA pour aller plus vite. Mais ce qui compte à la fin, c'est que le site s'ouvre vite sur un téléphone et que le client puisse vous écrire en un clic.",
+      "cta": "Voir ce que je fais"
     },
     "skills": {
       "frontend": {
@@ -74,33 +74,33 @@
       }
     },
     "process": {
-      "badge": "Ma Méthode",
-      "title": "Un Plan pour le Succès",
-      "subtitle": "Mon processus est fondé sur la clarté, la collaboration et un engagement envers la qualité, garantissant le succès de votre projet du début à la fin.",
+      "badge": "Comment ça se passe",
+      "title": "Quatre étapes, une semaine.",
+      "subtitle": "Vous choisissez le modèle, vous m'envoyez vos photos et vos textes, je mets en ligne. Vous validez, c'est prêt.",
       "step1": {
-        "title": "Découverte & Stratégie",
-        "description": "Nous commençons par une analyse approfondie de vos objectifs, de votre public et de vos défis pour définir une feuille de route claire."
+        "title": "Vous choisissez",
+        "description": "Vous ouvrez les modèles et vous me dites lequel vous plaît, ou ce que vous cherchez."
       },
       "step2": {
-        "title": "Conception & Développement",
-        "description": "Je crée un design au pixel près et écris du code propre et évolutif pour donner vie à la vision, avec des points réguliers."
+        "title": "Vous envoyez vos contenus",
+        "description": "Le nom, les photos, les textes, le numéro WhatsApp. Un message suffit, je vous dis exactement quoi m'envoyer."
       },
       "step3": {
-        "title": "Tests & Affinements",
-        "description": "Des tests rigoureux sur tous les appareils garantissent une expérience sans bug. J'affine chaque détail en fonction des retours."
+        "title": "Je construis",
+        "description": "Je mets vos contenus dans le modèle et je vous montre une version en ligne. Vous dites ce qui ne va pas."
       },
       "step4": {
-        "title": "Lancement & Support",
-        "description": "Après un déploiement en douceur, je fournis un support continu pour garantir que votre site fonctionne parfaitement et continue d'évoluer."
+        "title": "Votre site est en ligne",
+        "description": "Vous recevez votre adresse, votre QR code et le lien à mettre sur WhatsApp et Facebook."
       }
     },
-    "portfolioBadge": "Mes Créations",
-    "portfolioTitle": "Les Mondes Numériques que j'ai façonnés",
-    "portfolioSubtitle": "Découvrez les expériences numériques que j'ai créées – chaque projet est une histoire de collaboration et de code.",
+    "portfolioBadge": "Portfolio",
+    "portfolioTitle": "Neuf sites, neuf métiers.",
+    "portfolioSubtitle": "Chaque carte ouvre un vrai site, pas une image. Vous choisissez un modèle, je mets vos photos et votre nom.",
     "portfolioCta": "Plus sur mon Site Multi-Services",
     "portfolioCtaLink": "https://gincoder.online",
-    "servicesTitle": "Votre Vision, Forgée avec Expertise en Code",
-    "servicesSubtitle": "Je propose une gamme complète de services pour bâtir votre presence numérique de A à Z, des sites e-commerce élégants aux portfolios dynamiques.",
+    "servicesTitle": "Ce que je fais",
+    "servicesSubtitle": "Un site, un QR code, des visuels. Prix affichés, livré en une semaine.",
     "moreAboutMe": "À Propos & Multi-Services",
     "faq": {
       "badge": "Des questions ?",

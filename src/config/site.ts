@@ -4,8 +4,8 @@ export const siteConfig = {
   name: "Gincoder Portfolio Pro",
   title: "Gincoder | Expert Freelance Web & AI Developer",
   description: "Gincoder is a freelance web developer and software engineer specializing in high-performance websites, custom AI solutions, and dynamic user experiences with Next.js, React, and Genkit.",
-  url: "https://gincoder.online",
-  ogImage: "https://gincoder.online/og-default.jpg",
+  url: "https://portfolio.gincoder.online",
+  ogImage: "https://portfolio.gincoder.online/og-default.jpg",
   author: "Gincoder",
   email: "gincoder-ms@outlook.fr",
   socials: {

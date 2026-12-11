@@ -122,6 +122,56 @@
         "question": "What kind of support do you offer after the project is launched?",
         "answer": "I offer a 30-day period of free support after launch to fix any bugs or issues that may arise. After that, I offer flexible monthly maintenance plans to handle updates, security checks, and minor feature additions to keep your site in top shape."
       }
+    },
+    "pricing": {
+      "badge": "Pricing",
+      "title": "What it costs.",
+      "subtitle": "Three packages. The price includes putting your photos, your texts and your WhatsApp number in place.",
+      "currency": "$",
+      "note": "Paid in two installments. Timeline starts when I receive your content.",
+      "cta": "Order",
+      "popular": "Most requested",
+      "packs": [
+        {
+          "name": "Essential",
+          "desc": "One page. One link. One QR code.",
+          "price": "500",
+          "suffix": "",
+          "features": [
+            "1 full page",
+            "Mobile friendly",
+            "WhatsApp and call buttons",
+            "Custom QR code",
+            "Delivered in 7 days"
+          ]
+        },
+        {
+          "name": "Pro",
+          "desc": "To show your products and take orders.",
+          "price": "1 200",
+          "suffix": "",
+          "features": [
+            "Up to 5 pages",
+            "Photo gallery or menu",
+            "Contact form",
+            "QR code + printable poster",
+            "2 revisions after delivery"
+          ]
+        },
+        {
+          "name": "Custom",
+          "desc": "Catalogue, booking, admin panel.",
+          "price": "3 500",
+          "suffix": "+",
+          "features": [
+            "Catalogue or booking",
+            "Multiple languages",
+            "Admin dashboard",
+            "Payment or delivery integration",
+            "Detailed quote within 48 h"
+          ]
+        }
+      ]
     }
   },
   "ProjectCard": {

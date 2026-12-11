@@ -122,6 +122,56 @@
         "question": "Quel type de support offrez-vous après le lancement du projet ?",
         "answer": "J'offre une période de 30 jours de support gratuit après le lancement pour corriger les bugs ou problèmes qui pourraient survenir. Ensuite, je propose des plans de maintenance mensuels flexibles pour gérer les mises à jour, les contrôles de sécurité et les ajouts de fonctionnalités mineures afin de maintenir votre site en parfait état."
       }
+    },
+    "pricing": {
+      "badge": "Tarifs",
+      "title": "Combien ça coûte.",
+      "subtitle": "Trois formules. Le prix comprend l'intégration de vos photos, de vos textes et de votre numéro WhatsApp.",
+      "currency": "€",
+      "note": "Paiement en deux fois. Le délai court à partir de la réception de vos contenus.",
+      "cta": "Commander",
+      "popular": "Le plus demandé",
+      "packs": [
+        {
+          "name": "Essentiel",
+          "desc": "Une page. Un lien. Un QR code.",
+          "price": "450",
+          "suffix": "",
+          "features": [
+            "1 page complète",
+            "Adapté au téléphone",
+            "Bouton WhatsApp et appel",
+            "QR code personnalisé",
+            "Livré en 7 jours"
+          ]
+        },
+        {
+          "name": "Pro",
+          "desc": "Pour montrer vos produits et recevoir les commandes.",
+          "price": "1 100",
+          "suffix": "",
+          "features": [
+            "Jusqu'à 5 pages",
+            "Galerie photos ou menu",
+            "Formulaire de contact",
+            "QR code + affiche à imprimer",
+            "2 retouches après livraison"
+          ]
+        },
+        {
+          "name": "Sur mesure",
+          "desc": "Catalogue, réservation, espace d’administration.",
+          "price": "3 000",
+          "suffix": "+",
+          "features": [
+            "Catalogue ou réservation",
+            "Plusieurs langues",
+            "Espace d’administration",
+            "Paiement ou livraison intégrés",
+            "Devis détaillé sous 48 h"
+          ]
+        }
+      ]
     }
   },
   "ProjectCard": {

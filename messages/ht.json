@@ -48,7 +48,7 @@
       "email": "Voye yon imèl",
       "instagram": "Swiv mwen sou Instagram"
     },
-     "about": {
+    "about": {
       "badge": "Kiyès mwen ye",
       "title": "Soti nan Kòd rive nan Kreyasyon: Vwayaj Devlopè Mwen",
       "p1": "Mwen se yon devlopè pasyone e oryante sou rezilta, ki gen talan pou transfòme pwoblèm konplèks an eksperyans dijital elegant ak fasil pou itilize. Vwayaj mwen nan teknoloji te kòmanse avèk yon gwo kiryozite pou konprann kijan bagay yo mache, ki te vin tounen yon gwo pasyon pou konstwi sitwèb solid ak aplikasyon entèlijan.",
@@ -102,7 +102,7 @@
     "servicesTitle": "Vizyon Ou, Fòje ak Ekspètiz nan Kòd",
     "servicesSubtitle": "Mwen ofri yon seri sèvis konplè pou konstwi prezans dijital ou de A a Z, soti nan sit e-commerce elegant rive nan pòtfolyo dinamik.",
     "moreAboutMe": "Apwopo & Plizyè Sèvis",
-     "faq": {
+    "faq": {
       "badge": "Kesyon?",
       "title": "Kesyon yo poze souvan",
       "subtitle": "Ou gen kesyon? Mwen gen repons. Men kèk kesyon moun poze souvan sou pwosesis ak sèvis mwen yo.",
@@ -122,6 +122,56 @@
         "question": "Ki kalite sipò ou ofri apre pwojè a fin lanse?",
         "answer": "Mwen ofri yon peryòd 30 jou sipò gratis apre lansman pou m korije nenpòt erè oswa pwoblèm ki ka parèt. Apre sa, mwen ofri plan antretyen mansyèl fleksib pou jere mizajou, verifikasyon sekirite, ak ti ajoute fonksyonalite pou kenbe sit ou a an pafè kondisyon."
       }
+    },
+    "pricing": {
+      "badge": "Tarif",
+      "title": "Konbyen sa koute.",
+      "subtitle": "Twa fòmil. Pri a gen ladann foto w, tèks ou ak nimewo WhatsApp ou.",
+      "currency": "HTG",
+      "note": "Peman an de fwa. Delè a kòmanse lè m resevwa kontni w.",
+      "cta": "Kòmande",
+      "popular": "Pi mande a",
+      "packs": [
+        {
+          "name": "Esansyèl",
+          "desc": "Yon paj. Yon lyen. Yon kòd QR.",
+          "price": "5 000",
+          "suffix": "",
+          "features": [
+            "1 paj konplè",
+            "Bon sou telefòn",
+            "Bouton WhatsApp ak apèl",
+            "Kòd QR pèsonalize",
+            "Livre nan 7 jou"
+          ]
+        },
+        {
+          "name": "Pro",
+          "desc": "Pou montre pwodwi w epi resevwa kòmand.",
+          "price": "9 000",
+          "suffix": "",
+          "features": [
+            "Jiska 5 paj",
+            "Galri foto oswa meni",
+            "Fòm kontak",
+            "Kòd QR + afich",
+            "2 retouch apre livrezon"
+          ]
+        },
+        {
+          "name": "Sou mezi",
+          "desc": "Katalòg, rezèvasyon, espas admin.",
+          "price": "15 000",
+          "suffix": "+",
+          "features": [
+            "Katalòg oswa rezèvasyon",
+            "Plizyè lang",
+            "Espas administrasyon",
+            "Peman oswa livrezon",
+            "Devi detaye nan 48 è"
+          ]
+        }
+      ]
     }
   },
   "ProjectCard": {

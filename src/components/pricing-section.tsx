@@ -16,6 +16,7 @@ type Pricing = {
   popular: string;
   currencyLabel: string;
   note: string;
+  currencyNote?: string;
   defaultCurrency: string;
   currencies: Currency[];
   packs: Pack[];
@@ -127,6 +128,9 @@ export function PricingSection({ pricing }: { pricing: Pricing }) {
         </div>
 
         <p className="mt-8 text-center text-xs text-foreground/60">{pricing.note}</p>
+        {pricing.currencyNote && (
+          <p className="mt-2 text-center text-xs text-foreground/45">{pricing.currencyNote}</p>
+        )}
       </div>
     </section>
   );

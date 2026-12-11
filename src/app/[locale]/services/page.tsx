@@ -81,7 +81,7 @@ export default function ServicesPage({ params: { locale } }: { params: { locale:
         serviceType: t(`categories.${category}.title`),
         offers: {
             '@type': 'Offer',
-            priceCurrency: 'USD',
+            priceCurrency: 'HTG',
         }
       };
       return serviceSchema;

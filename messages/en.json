@@ -126,17 +126,15 @@
     "pricing": {
       "badge": "Pricing",
       "title": "What it costs.",
-      "subtitle": "Three packages. The price includes putting your photos, your texts and your WhatsApp number in place.",
-      "currency": "$",
-      "note": "Paid in two installments. Timeline starts when I receive your content.",
+      "subtitle": "The price includes putting your photos, your texts and your WhatsApp number in place.",
       "cta": "Order",
       "popular": "Most requested",
+      "currencyLabel": "Currency",
+      "note": "Paid in two installments. Timeline starts when I receive your content.",
       "packs": [
         {
           "name": "Essential",
           "desc": "One page. One link. One QR code.",
-          "price": "500",
-          "suffix": "",
           "features": [
             "1 full page",
             "Mobile friendly",
@@ -148,8 +146,6 @@
         {
           "name": "Pro",
           "desc": "To show your products and take orders.",
-          "price": "1 200",
-          "suffix": "",
           "features": [
             "Up to 5 pages",
             "Photo gallery or menu",
@@ -161,8 +157,6 @@
         {
           "name": "Custom",
           "desc": "Catalogue, booking, admin panel.",
-          "price": "3 500",
-          "suffix": "+",
           "features": [
             "Catalogue or booking",
             "Multiple languages",
@@ -171,7 +165,52 @@
             "Detailed quote within 48 h"
           ]
         }
-      ]
+      ],
+      "currencies": [
+        {
+          "code": "HTG",
+          "symbol": "HTG",
+          "prices": [
+            "5 000",
+            "9 000",
+            "15 000"
+          ],
+          "suffix": [
+            "",
+            "",
+            "+"
+          ]
+        },
+        {
+          "code": "USD",
+          "symbol": "$",
+          "prices": [
+            "500",
+            "1 200",
+            "3 500"
+          ],
+          "suffix": [
+            "",
+            "",
+            "+"
+          ]
+        },
+        {
+          "code": "EUR",
+          "symbol": "€",
+          "prices": [
+            "450",
+            "1 100",
+            "3 000"
+          ],
+          "suffix": [
+            "",
+            "",
+            "+"
+          ]
+        }
+      ],
+      "defaultCurrency": "HTG"
     }
   },
   "ProjectCard": {

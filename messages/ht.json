@@ -126,17 +126,15 @@
     "pricing": {
       "badge": "Tarif",
       "title": "Konbyen sa koute.",
-      "subtitle": "Twa fòmil. Pri a gen ladann foto w, tèks ou ak nimewo WhatsApp ou.",
-      "currency": "HTG",
-      "note": "Peman an de fwa. Delè a kòmanse lè m resevwa kontni w.",
+      "subtitle": "Pri a gen ladann foto w, tèks ou ak nimewo WhatsApp ou.",
       "cta": "Kòmande",
       "popular": "Pi mande a",
+      "currencyLabel": "Deviz",
+      "note": "Peman an de fwa. Delè a kòmanse lè m resevwa kontni w.",
       "packs": [
         {
           "name": "Esansyèl",
           "desc": "Yon paj. Yon lyen. Yon kòd QR.",
-          "price": "5 000",
-          "suffix": "",
           "features": [
             "1 paj konplè",
             "Bon sou telefòn",
@@ -148,8 +146,6 @@
         {
           "name": "Pro",
           "desc": "Pou montre pwodwi w epi resevwa kòmand.",
-          "price": "9 000",
-          "suffix": "",
           "features": [
             "Jiska 5 paj",
             "Galri foto oswa meni",
@@ -161,8 +157,6 @@
         {
           "name": "Sou mezi",
           "desc": "Katalòg, rezèvasyon, espas admin.",
-          "price": "15 000",
-          "suffix": "+",
           "features": [
             "Katalòg oswa rezèvasyon",
             "Plizyè lang",
@@ -171,7 +165,52 @@
             "Devi detaye nan 48 è"
           ]
         }
-      ]
+      ],
+      "currencies": [
+        {
+          "code": "HTG",
+          "symbol": "HTG",
+          "prices": [
+            "5 000",
+            "9 000",
+            "15 000"
+          ],
+          "suffix": [
+            "",
+            "",
+            "+"
+          ]
+        },
+        {
+          "code": "USD",
+          "symbol": "$",
+          "prices": [
+            "500",
+            "1 200",
+            "3 500"
+          ],
+          "suffix": [
+            "",
+            "",
+            "+"
+          ]
+        },
+        {
+          "code": "EUR",
+          "symbol": "€",
+          "prices": [
+            "450",
+            "1 100",
+            "3 000"
+          ],
+          "suffix": [
+            "",
+            "",
+            "+"
+          ]
+        }
+      ],
+      "defaultCurrency": "HTG"
     }
   },
   "ProjectCard": {

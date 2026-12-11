@@ -16,6 +16,7 @@ import { siteConfig } from '@/config/site';
 import { locales } from '@/navigation';
 import { JsonLd, personSchema, generateBreadcrumbs } from '@/components/json-ld';
 import { FaqSection } from '@/components/faq-section';
+import { PricingSection } from '@/components/pricing-section';
 
 export async function generateMetadata({params: {locale}}: {params: {locale: string}}): Promise<Metadata> {
   const t = await getTranslations({locale, namespace: 'Seo.home'});
@@ -265,57 +266,7 @@ export default function Home({params: {locale}}: {params: {locale: string}}) {
           </div>
         </section>
         
-        {/* Pricing Section */}
-        <section id="tarifs" className="w-full py-12 md:py-24 lg:py-32 bg-card/60">
-          <div className="container px-4 md:px-6">
-            <div className="mx-auto max-w-3xl space-y-3 text-center">
-              <Badge variant="secondary">{pricing.badge}</Badge>
-              <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl">{pricing.title}</h2>
-              <p className="text-foreground/75 md:text-lg">{pricing.subtitle}</p>
-            </div>
-            <div className="mt-12 grid gap-6 md:grid-cols-3">
-              {pricing.packs.map((pack: any, i: number) => (
-                <div
-                  key={pack.name}
-                  className={
-                    "relative flex flex-col rounded-2xl border p-6 " +
-                    (i === 1
-                      ? "border-primary bg-primary/5 shadow-lg shadow-primary/10"
-                      : "border-border bg-background/60")
-                  }
-                >
-                  {i === 1 && (
-                    <span className="absolute -top-3 left-6 rounded-full bg-primary px-3 py-1 text-[11px] font-bold uppercase tracking-wide text-primary-foreground">
-                      {pricing.popular}
-                    </span>
-                  )}
-                  <h3 className="font-headline text-xl font-bold">{pack.name}</h3>
-                  <p className="mt-1 text-sm text-foreground/70">{pack.desc}</p>
-                  <div className="mt-5 flex items-baseline gap-1">
-                    <span className="font-headline text-3xl font-bold text-primary">
-                      {pack.price} {pricing.currency}
-                    </span>
-                    <span className="text-lg font-semibold text-primary">{pack.suffix}</span>
-                  </div>
-                  <ul className="mt-5 flex-1 space-y-2 text-sm text-foreground/80">
-                    {pack.features.map((f: string) => (
-                      <li key={f} className="flex gap-2">
-                        <CheckCircle className="mt-0.5 h-4 w-4 flex-none text-primary" />
-                        <span>{f}</span>
-                      </li>
-                    ))}
-                  </ul>
-                  <Button asChild className="mt-6 w-full" variant={i === 1 ? "default" : "outline"}>
-                    <a href={siteConfig.socials.whatsapp} target="_blank" rel="noopener noreferrer">
-                      {pricing.cta}
-                    </a>
-                  </Button>
-                </div>
-              ))}
-            </div>
-            <p className="mt-8 text-center text-xs text-foreground/60">{pricing.note}</p>
-          </div>
-        </section>
+        <PricingSection pricing={pricing} />
 
         {/* FAQ Section */}
         <FaqSection page="HomePage" />

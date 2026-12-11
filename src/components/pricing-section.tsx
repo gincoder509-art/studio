@@ -113,7 +113,9 @@ export function PricingSection({ pricing }: { pricing: Pricing }) {
 
               <Button asChild className="mt-6 w-full" variant={i === 1 ? 'default' : 'outline'}>
                 <a
-                  href={siteConfig.socials.whatsapp}
+                  href={`https://wa.me/50944539500?text=${encodeURIComponent(
+                    `Bonjour, je veux la formule ${pack.name} (${currency.prices[i]} ${currency.code}). Mon commerce est a : `
+                  )}`}
                   target="_blank"
                   rel="noopener noreferrer"
                 >

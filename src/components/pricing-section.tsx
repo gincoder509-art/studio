@@ -5,6 +5,7 @@ import { CheckCircle } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { siteConfig } from '@/config/site';
+import { track } from '@vercel/analytics';
 
 type Pack = { name: string; desc: string; features: string[] };
 type Currency = { code: string; symbol: string; prices: string[]; suffix: string[] };
@@ -119,6 +120,7 @@ export function PricingSection({ pricing }: { pricing: Pricing }) {
                   )}`}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={() => track('whatsapp_click', { offer: pack.name, currency: currency.code })}
                 >
                   {pricing.cta}
                 </a>

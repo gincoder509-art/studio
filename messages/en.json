@@ -32,14 +32,14 @@
   },
   "HomePage": {
     "heroBadge": "Freelance Web & AI Developer",
-    "heroTitle": "You have a vision. I have the code to bring it to life.",
-    "heroSubtitle": "Hi, I'm Gincoder. A freelance web developer based in Haiti, crafting beautiful, high-performance websites and AI solutions that captivate and convert. Ready to make your mark?",
+    "heroTitle": "Your business online, in one week.",
+    "heroSubtitle": "Hi, I'm Gincoder. I build websites for shops and institutions in Haiti. You pick a template, I put your photos and your name in it, and your site goes live.",
     "typewriter": {
-      "static": "I HELP BUSINESSES",
+      "static": "I BUILD WEBSITES FOR",
       "words": [
-        "BUILD HIGH-PERFORMANCE SITES.",
-        "TURN VISION INTO REALITY.",
-        "DEVELOP CUSTOM AI SOLUTIONS."
+        "RESTAURANTS AND SHOPS.",
+        "SCHOOLS AND CLINICS.",
+        "SALONS AND CHURCHES."
       ]
     },
     "contactMethods": {
@@ -49,11 +49,11 @@
       "instagram": "Follow on Instagram"
     },
     "about": {
-      "badge": "Who I Am",
-      "title": "From Code to Creation: My Developer Journey",
-      "p1": "I am a passionate and results-oriented developer with a knack for turning complex problems into elegant, user-friendly digital experiences. My journey into technology started with a deep curiosity for how things work, which evolved into a full-blown passion for building robust websites and intelligent applications.",
-      "p2": "Based in Haiti, I bring a unique perspective and a relentless drive to deliver world-class digital products. My expertise lies in the modern web stack, particularly Next.js and React for building lightning-fast frontends, and Genkit for integrating powerful AI capabilities. I don't just write code; I build solutions that drive growth and solve real-world problems for my clients.",
-      "cta": "Explore My Services"
+      "badge": "Who I am",
+      "title": "Who I am",
+      "p1": "My name is Gincoder. I build websites for shops and institutions in Haiti. I live in Limonade, in the North.",
+      "p2": "I work with Next.js and React, and I use AI to move faster. What matters in the end is that the site opens fast on a phone, and that a customer can message you in one tap.",
+      "cta": "See what I do"
     },
     "skills": {
       "frontend": {
@@ -74,33 +74,33 @@
       }
     },
     "process": {
-      "badge": "My Method",
-      "title": "A Blueprint for Success",
-      "subtitle": "My process is built on clarity, collaboration, and a commitment to quality, ensuring your project's success from start to finish.",
+      "badge": "How it works",
+      "title": "Four steps, one week.",
+      "subtitle": "You pick the template, send me your photos and texts, I publish it. You approve, it is done.",
       "step1": {
-        "title": "Discovery & Strategy",
-        "description": "We start with a deep dive into your goals, audience, and challenges to define a clear roadmap for the project."
+        "title": "You choose",
+        "description": "You open the templates and tell me which one you like, or what you are looking for."
       },
       "step2": {
-        "title": "Design & Development",
-        "description": "I craft a pixel-perfect design and write clean, scalable code to bring the vision to life, with regular check-ins."
+        "title": "You send your content",
+        "description": "Name, photos, texts, WhatsApp number. One message is enough, I tell you exactly what to send."
       },
       "step3": {
-        "title": "Testing & Refinement",
-        "description": "Rigorous testing across devices ensures a bug-free experience. I refine every detail based on feedback."
+        "title": "I build it",
+        "description": "I put your content in the template and show you a live version. You say what is wrong."
       },
       "step4": {
-        "title": "Launch & Support",
-        "description": "After a smooth deployment, I provide ongoing support to ensure your website runs flawlessly and continues to evolve."
+        "title": "Your site is live",
+        "description": "You get your address, your QR code and the link for WhatsApp and Facebook."
       }
     },
     "portfolioBadge": "My Work",
-    "portfolioTitle": "Digital Worlds I've Forged",
-    "portfolioSubtitle": "Explore the digital experiences I've brought to life—each a story of collaboration and code.",
+    "portfolioTitle": "Nine sites, nine trades.",
+    "portfolioSubtitle": "Every card opens a real site, not an image. Pick a template, I add your photos and your name.",
     "portfolioCta": "More on my Multi-Service Site",
     "portfolioCtaLink": "https://gincoder.online",
-    "servicesTitle": "Your Vision, Expertly Forged in Code",
-    "servicesSubtitle": "I offer a full suite of services to build your digital presence from the ground up, from sleek e-commerce sites to dynamic portfolios.",
+    "servicesTitle": "What I do",
+    "servicesSubtitle": "A site, a QR code, visuals. Prices shown, delivered in one week.",
     "moreAboutMe": "About Me & Multi-Services",
     "faq": {
       "badge": "Questions?",

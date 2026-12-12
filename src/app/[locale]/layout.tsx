@@ -3,6 +3,7 @@ import {NextIntlClientProvider} from 'next-intl';
 import {getMessages, unstable_setRequestLocale} from 'next-intl/server';
 import { BackgroundBubbles } from '@/components/background-bubbles';
 import { JsonLd, organizationSchema, websiteSchema } from '@/components/json-ld';
+import { LangSync } from '@/components/lang-sync';
 
 const locales = ['en', 'fr', 'ht'];
 
@@ -24,6 +25,7 @@ export default async function LocaleLayout({
     <NextIntlClientProvider locale={locale} messages={messages}>
       <JsonLd schema={organizationSchema} />
       <JsonLd schema={websiteSchema} />
+      <LangSync />
       <BackgroundBubbles />
       {children}
       <Toaster />

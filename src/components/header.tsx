@@ -3,13 +3,16 @@
 import { Link } from '@/navigation';
 import { CodeXml, Menu, Home, Briefcase, Settings, Info, Bot, HelpCircle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { useTranslations } from 'next-intl';
+import { useTranslations, useLocale } from 'next-intl';
 import { LocaleSwitcher } from './locale-switcher';
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet';
 
 export function Header() {
   const t = useTranslations('Navigation');
   const tHeader = useTranslations('Header');
+  const locale = useLocale();
+  const menuLabel =
+    locale === 'en' ? 'Open menu' : locale === 'ht' ? 'Louvri meni' : 'Ouvrir le menu';
 
   const navLinks = [
     { href: '/#portfolio', label: t('portfolio'), Icon: Briefcase },
@@ -52,7 +55,7 @@ export function Header() {
             <SheetTrigger asChild>
               <Button variant="outline" size="icon">
                 <Menu className="h-6 w-6" />
-                <span className="sr-only">Open menu</span>
+                <span className="sr-only">{menuLabel}</span>
               </Button>
             </SheetTrigger>
             <SheetContent side="right" className="w-full max-w-xs p-6">

@@ -21,14 +21,21 @@ function sessionId() {
   }
 }
 
+/**
+ * Content-Type text/plain volontairement : c'est un type « simple » pour CORS,
+ * donc aucun contrôle préalable n'est requis. sendBeacon avec du JSON échouait
+ * silencieusement dans certains navigateurs.
+ */
 function send(endpoint: string, payload: Record<string, unknown>) {
   try {
-    const body = JSON.stringify(payload);
-    if (navigator.sendBeacon) {
-      navigator.sendBeacon(endpoint, new Blob([body], { type: 'application/json' }));
-    } else {
-      fetch(endpoint, { method: 'POST', body, headers: { 'Content-Type': 'application/json' }, keepalive: true });
-    }
+    fetch(endpoint, {
+      method: 'POST',
+      body: JSON.stringify(payload),
+      headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
+      keepalive: true,
+      mode: 'cors',
+      credentials: 'omit',
+    }).catch(() => {});
   } catch {
     /* silencieux : ne jamais casser le site pour une statistique */
   }
